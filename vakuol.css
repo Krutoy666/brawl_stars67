@@ -1,0 +1,968 @@
+html {
+    zoom: 0.75;
+}
+
+body {
+    background-color: #dcc3a1;
+    margin: 0;
+}
+
+header {
+    height: 80px;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(63, 90, 51, .85);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 0px;
+    color: white;
+}
+
+.glavnav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.glavnav p {
+    color: #dcc3a1;
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+
+.glavnav button {
+    padding: 25px 35px;
+    background-color: #dcc3a1;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.glavnav button:hover {
+    padding: 28px 38px;
+    transition: 50ms;
+    background-color: rgb(189, 155, 114);
+}
+
+.logodiv {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logodiv p {
+    font-size: 30px;
+    color: #dcc3a1;
+}
+.logo {
+    width: 120px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.logo p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#glavkran {
+    min-height: 400px;
+    padding: 0px 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+#glavkran h1 {
+    max-width: 700px;
+    margin: 0 0 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 104px;
+    font-weight: 800;
+    color: black;
+}
+
+#glavkran button {
+    padding: 20px 60px;
+    border-radius: 20px;
+    background-color: rgb(189, 155, 114);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/*#glavkran button:active {
+    background-color: rgb(189, 155, 114);
+    color: aliceblue;
+    padding: 202px 602px;
+    transition: 10s;
+}*/
+
+#glavkran button:hover {
+    background-color: rgb(189, 155, 114);
+    transform: scale(1);
+    padding: 23px 63px;
+}
+
+#glavkran p {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+video {
+    flex: 1 1 50%;
+    min-width: 0;     
+    width: 50%;
+    max-width: 100%;
+    height: auto;
+    max-height: 600px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+#text1{
+    display: flex;
+    gap: 40px;
+    padding: 80px 80px;
+    box-sizing: border-box;
+    background:rgb(189, 155, 114);
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.galereya-text {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 60px;
+    margin: 40px 0px 20px;
+}
+
+.text {
+    font-size: 30px;
+}
+
+/* #galereyaDiv {
+    display: grid;
+    grid-template-columns: repeat(3, 950px);
+    gap: 0px;
+}
+
+#galereyaDiv img {
+    padding: 10px 50px;
+    width: 80%;
+    height: auto;
+    display: block;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+*/
+
+#galereyaDiv {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    padding: 0 50px 50px;
+}
+
+#galereyaDiv img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    padding: 0;
+    margin: 0;
+}
+
+/*
+.preimushestva {
+    padding: 60px 50px;
+}
+
+.preimushestvaH2 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 44px;
+    margin: 0 0 44;
+}
+
+.preimushestvaDiv {
+    display: flex;
+    flex-wrap: flex;
+    grid-template-columns: repeat(3 1fr); 
+    gap: 30px;
+    justify-content: center;
+}
+
+.preimushestvaDiv article {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    border-radius: 20px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, box-shadov 0,3s;
+}
+
+*/
+
+/*
+.preimushestvaDiv article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0,25);
+} */
+
+/*
+.preimushestvaDiv img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.preimushestvaDiv h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 26px;
+    margin: 0 0 10px;
+    color: rgb(65,  117, 133);
+}
+
+.preimushestvaDiv p {
+    font-size: 18px;
+    margin: o;
+}
+
+.prices {
+    padding: 60px 50px;
+}
+
+.prices h2 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 44px;
+    margin: 0 0 40px;
+}
+
+.prices-row {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start; 
+}
+
+.price-col {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.price-col > button {
+    padding: 18px 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(65, 117, 133);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.price-col > button:hover {
+    background-color: rgb(56, 171, 169);
+}
+
+.price-col article {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    display: none;
+}
+
+.price-col.open article {
+    display: block;
+}
+
+.price-col article button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(65, 117, 133);
+    cursor: pointer;
+}
+
+section >div {
+    background: color(srgb rgb(201, 167, 135));
+    padding: 24px 16px;
+    text-align: center;
+} 
+
+
+section >div >p {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 18px;
+}
+section > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+section > div > p {
+    grid-column: 1/-1;
+}
+article {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px 8px;
+    box-shadow: 0 2px 6px rgba(rgb(175, 140, 105));
+}
+article img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+article h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+} 
+
+
+.f button {
+    background-image: url(img/cat.png);
+    padding: 200px 200px;
+}
+
+.f button:active {
+    background-image: url(img/pop.png);
+    padding: 200px 200px;
+}
+
+.a button {
+    background-image: url(img/babachai.png);
+    padding: 200px 200px;
+    width: 100%;
+    height: 600px;
+}
+
+.a button:active {
+    background-image: url(img/babachai2.png);
+    padding: 200px 200px;
+    width: 100%;
+    height: 600px;
+} 
+
+.q button {
+    background-image: url(img/zolik1.png);
+    padding: 200px 200px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.q button:active {
+    background-image: url(img/zolik.png);
+    padding: 200px 200px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+/*
+@keyframes appear {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: none; } 
+}
+article {
+    animation: appear .6s ease-out 1 both;
+}
+
+.ball {
+    animation-name: move;
+    animation-duration: 1s;
+    animation-iteration-count: 3;
+} */
+
+.spinner{
+    width: 320px;
+    height: 320px;
+    border: 4px solid black;
+    border-top-color: red;
+    border-radius:  50%;
+  /*   animation: spin 1s infinite; */
+    /* display: block; */
+    /* justify-content: center; */
+}
+
+@media (max-width: 600px) {
+    section > div { grid-template-columns: 1fr;}
+}
+
+:root {
+  --green: #3f5a33;
+  --green-light: #dfe8d8;
+  --kraft: #c9a77c;
+  --kraft-dark: #d6b790;
+  --brown: #2a1a10;
+}
+
+/* ===== Секция «Свяжитесь с нами» ===== */
+main > section:has(form) {
+  position: relative;
+  z-index: 1;
+  padding: 48px 20px 80px;
+  background: var(--kraft);
+  clip-path: polygon(0 0, 100% 0, 100% 94%, 94% 97%, 88% 94%, 80% 98%, 72% 95%,
+                     64% 98%, 55% 95%, 46% 98%, 38% 95%, 28% 98%, 20% 95%,
+                     10% 98%, 4% 95%, 0 97%);
+}
+
+main > section:has(form) h2 {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--brown);
+}
+
+main > section:has(form) form {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+}
+
+main > section:has(form) label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 700;
+  color: var(--brown);
+}
+
+main > section:has(form) input[type="text"],
+main > section:has(form) input[type="tel"],
+main > section:has(form) textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--kraft-dark);
+  font: inherit;
+  color: var(--brown);
+}
+
+main > section:has(form) ::placeholder { color: #5a4630; }
+
+main > section:has(form) textarea {
+  height: 90px;
+  resize: vertical;
+}
+
+main > section:has(form) label:has(input[type="checkbox"]) {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 16px 0;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+main > section:has(form) input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #4a2c1a;
+}
+
+main > section:has(form) button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #4a2c1a, #6b4328 50%, #4a2c1a);
+  transition: filter .2s;
+}
+
+main > section:has(form) button:hover { filter: brightness(1.2); }
+
+main > section:has(form) input:focus,
+main > section:has(form) textarea:focus,
+main > section:has(form) button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+/* ===== Контакты (футер) ===== */
+.contacts {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 40px;
+    margin: 0;
+    padding: 36px 60px 36px;
+    background:  rgba(63, 90, 51, .85);
+    color: #fff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.contacts p {
+    margin: 0 0 4px;
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.contacts-addr { justify-self: start; }
+.contacts-phone { justify-self: end; }
+.contacts-addr p {
+    font-size: 38px;
+}
+
+.contacts-map {
+    display: block;
+    width: 420px;
+    height: 125px;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.contacts-map img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contacts-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.contacts-social a {
+    display: block;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: none;
+    transition: transform .2s, filter .2s;
+}
+
+.contacts-social a:hover {
+    transform: scale(1.1);
+    filter: brightness(1.15);
+}
+
+.contacts-social img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 800px) {
+    .contacts {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        padding: 80px 20px 30px;
+    }
+    .contacts-addr, .contacts-phone { justify-self: center; }
+    .contacts-social { justify-content: center; }
+}
+
+/* ===== 7. Стоимость услуг ===== */
+.prices {
+  padding: 48px 20px;
+  background: var(--kraft);
+}
+
+.prices h2 {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--brown);
+}
+
+.prices-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.price-col {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* кнопка-заголовок колонки (ЭКОНОМ, МИНИ ЭЛИТ, ...) */
+.price-col > button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--green);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: default;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .25);
+}
+
+/* карточка тарифа */
+.prices article {
+  position: relative;
+  padding: 36px 20px 20px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .2);
+  text-align: center;
+  color: var(--brown);
+}
+
+/* зелёный «скотч» сверху карточки */
+.prices article::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 90px;
+  height: 24px;
+  background: rgba(63, 90, 51, .85);
+  transform: translateX(-50%) rotate(-2deg);
+}
+
+.prices h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.prices article > p {
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.prices article > p span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b5a48;
+}
+
+.prices ul {
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+  line-height: 1.6;
+}
+
+.prices li + li { margin-top: 4px; }
+
+.prices article button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #4a2c1a, #6b4328 50%, #4a2c1a);
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  transition: filter .2s;
+}
+
+.prices article button:hover { filter: brightness(1.2); }
+
+/* ===== 8. Отзывы о нас ===== */
+main > section:has(> h2 + article) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  padding: 24px 20px 56px;
+  background: var(--kraft);
+}
+
+main > section:has(> h2 + article) h2 {
+  flex-basis: 100%;
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--brown);
+}
+
+/* карточка-«фотография» */
+main > section:has(> h2 + article) article {
+  width: 240px;
+  padding: 12px 12px 16px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+  color: var(--brown);
+  text-align: center;
+}
+
+main > section:has(> h2 + article) article:nth-of-type(odd)  { transform: rotate(-2deg); }
+main > section:has(> h2 + article) article:nth-of-type(even) { transform: rotate(2deg); }
+
+/* если добавите <img> в отзыв */
+main > section:has(> h2 + article) article img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+/* имя */
+main > section:has(> h2 + article) article p:first-child {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+/* текст отзыва */
+main > section:has(> h2 + article) article p:nth-child(2) {
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* звёздочки под текстом */
+main > section:has(> h2 + article) article::after {
+  content: "★★★★★";
+  display: block;
+  margin-top: 10px;
+  color: #e0a526;
+  letter-spacing: 3px;
+}
+
+.preimushestva {
+    background: #dcc3a1;
+    padding: 50px 40px;
+}
+
+.preimushestvaH2 {
+    text-align: center;
+    font-size: 32px;
+    color: #2b1d12;
+    margin-bottom: 30px;
+}
+
+.preimushestvaDiv {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.preimushestvaDiv article {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.preimushestvaDiv img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.preimushestvaDiv h3 {
+    font-size: 20px;
+    color: #2b1d12;
+    margin-bottom: 10px;
+}
+
+.preimushestvaDiv p {
+    font-size: 14px;
+    color: #5c4938;
+}
+
+.modal {
+    border: none;
+    padding: 0;
+    background: none;
+    width: min(500px, 94vw);
+    max-height: 94vh;
+    overflow: visible;
+}
+
+.modal::backdrop {
+    background: rgba(42, 26, 16, .65);
+}
+
+.modal-body {
+    position: relative;
+    box-sizing: border-box;
+    max-height: 94vh;
+    overflow-y: auto;
+    padding: 36px 20px 32px;
+    background: #c9a77c;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+    color: #2a1a10;
+}
+
+.modal h2 {
+    margin: 0 0 16px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+    color: #2a1a10;
+}
+
+.modal-tariff {
+    margin: -6px 0 16px;
+    text-align: center;
+    font-weight: 700;
+    color: #3f5a33;
+}
+
+/* белая карточка с формой */
+.modal form,
+.modal .thanks {
+    margin: 0 auto;
+    padding: 24px;
+    background: #3f5a33;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+}
+
+.modal label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: 700;
+    color: #2a1a10;
+}
+
+.modal label:first-of-type { margin-top: 0; }
+
+.modal input[type="text"],
+.modal input[type="tel"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #d6b790;
+    font: inherit;
+    color: #2a1a10;
+}
+
+.modal ::placeholder { color: #5a4630; }
+
+.modal input:focus,
+.modal button:focus-visible {
+    outline: 2px solid #3f5a33;
+    outline-offset: 2px;
+}
+
+.modal .modal-check {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    margin: 16px 0;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.modal .modal-check input {
+    margin-top: 3px;
+    accent-color: #4a2c1a;
+}
+
+.modal-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4a2c1a, #6b4328 50%, #4a2c1a);
+    transition: filter .2s;
+}
+
+.modal-submit:hover { filter: brightness(1.2); }
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    border: none;
+    background: none;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+    color: #2a1a10;
+}
+
+.thanks { text-align: center; }
+.thanks p { margin: 0 0 20px; font-size: 18px; }
+
+.modal input[type="date"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #d6b790;
+    font: inherit;
+    color: #2a1a10;
+    cursor: pointer;
+}
+
+.modal-dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.modal-dates label:first-of-type { margin-top: 12px; }
+
+.modal-sum {
+    margin: 12px 0 0;
+    text-align: center;
+    font-weight: 700;
+    color: #3f5a33;
+}
+
+@media (max-width: 420px) {
+    .modal-dates { grid-template-columns: 1fr; }
+}
+
