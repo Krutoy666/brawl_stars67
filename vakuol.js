@@ -123,3 +123,23 @@ document.getElementById('thanksClose').addEventListener('click', () => thanksDlg
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
 });
 
+const coords = [50.57728, 57.550773];
+const map = L.map('map', { scrollWheelZoom: false }).setView(coords, 16);
+
+/*
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+    subdomains: 'abcd',
+    maxZoom: 19,
+    attribution: '&copy; OpenStreetMap &copy; CARTO'
+}).addTo(map); 
+*/
+
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19,
+    attribution: 'Tiles &copy; Esri'
+}).addTo(map);
+
+L.marker(coords).addTo(map)
+    .bindPopup('Bark & Stay<br>Гостиница для собак')
+    .openPopup();
+
