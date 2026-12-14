@@ -539,19 +539,24 @@ main > section:has(form) button:focus-visible {
 }
 
 .contacts-map {
-    display: block;
-    width: 420px;
-    height: 125px;
-    border: none;
-    border-radius: 12px;
-    overflow: hidden;
+    width: 420px;        /* было 100% */
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.contacts-map img {
+.contacts-map iframe {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+    height: 240px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.contacts-map a {
+    color: #dcc3a1;
+    text-align: center;
+    font-size: 16px;
 }
 
 .contacts-social {
@@ -714,15 +719,15 @@ main > section:has(> h2 + article) h2 {
   flex-basis: 100%;
   margin: 0 0 8px;
   text-align: center;
-  font-size: 32px;
+  font-size: 44px;
   font-weight: 500;
   color: var(--brown);
 }
 
 /* карточка-«фотография» */
 main > section:has(> h2 + article) article {
-  width: 240px;
-  padding: 12px 12px 16px;
+  width: 340px;
+  padding: 18px 18px 22px;
   background: #fff;
   border-radius: 6px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
@@ -744,14 +749,15 @@ main > section:has(> h2 + article) article img {
 
 /* имя */
 main > section:has(> h2 + article) article p:first-child {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
+  font-size: 26px;
   font-weight: 700;
 }
 
 /* текст отзыва */
 main > section:has(> h2 + article) article p:nth-child(2) {
   margin: 0;
-  font-size: 14px;
+  font-size: 20px;
   font-style: italic;
   line-height: 1.4;
 }
@@ -760,7 +766,8 @@ main > section:has(> h2 + article) article p:nth-child(2) {
 main > section:has(> h2 + article) article::after {
   content: "★★★★★";
   display: block;
-  margin-top: 10px;
+  margin-top: 12px;
+  font-size: 24px;
   color: #e0a526;
   letter-spacing: 3px;
 }
@@ -772,7 +779,7 @@ main > section:has(> h2 + article) article::after {
 
 .preimushestvaH2 {
     text-align: center;
-    font-size: 32px;
+    font-size: 44px;
     color: #2b1d12;
     margin-bottom: 30px;
 }
@@ -799,13 +806,14 @@ main > section:has(> h2 + article) article::after {
 }
 
 .preimushestvaDiv h3 {
-    font-size: 20px;
+    font-size: 30px;
     color: #2b1d12;
-    margin-bottom: 10px;
+    margin-bottom: 14px;
 }
 
 .preimushestvaDiv p {
-    font-size: 14px;
+    font-size: 22px;
+    line-height: 1.4;
     color: #5c4938;
 }
 
@@ -966,3 +974,233 @@ main > section:has(> h2 + article) article::after {
     .modal-dates { grid-template-columns: 1fr; }
 }
 
+*, *::before, *::after { box-sizing: border-box; }
+
+img, video { max-width: 100%; }
+
+body { overflow-x: hidden; }
+
+/* ---------- Планшеты и ниже (до 1024px) ---------- */
+@media (max-width: 1024px) {
+    /* zoom: 0.75 на мобильных ломает масштаб — отключаем */
+    html { zoom: 1; }
+
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 24px;
+    }
+
+    .glavnav p { font-size: 30px; margin: 0; }
+    .glavnav button { padding: 16px 22px; font-size: 16px; }
+    .glavnav button:hover { padding: 16px 22px; }
+
+    .logodiv { flex-wrap: wrap; }
+    .logodiv p { font-size: 22px; margin: 0; }
+    .logo { width: 90px; }
+
+    #glavkran {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 24px;
+        gap: 24px;
+    }
+    #glavkran h1 { font-size: clamp(40px, 8vw, 72px); max-width: 100%; }
+    #glavkran p { font-size: 22px; }
+    #glavkran button:hover { padding: 20px 60px; }
+
+    video {
+        flex: none;
+        width: 100%;
+        max-height: none;
+    }
+
+    #text1 { padding: 40px 24px; }
+    .text { font-size: 20px; line-height: 1.5; }
+
+    .galereya-text { font-size: 40px; }
+    #galereyaDiv {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 0 8px 20px;
+}
+
+    .preimushestva { padding: 40px 24px; }
+    .preimushestvaH2 { font-size: 34px; }
+    .preimushestvaDiv h3 { font-size: 24px; }
+    .preimushestvaDiv p { font-size: 18px; }
+
+    .prices-row { max-width: 100%; }
+    .price-col { flex: 1 1 calc(50% - 14px); }
+
+    main > section:has(> h2 + article) h2 { font-size: 34px; }
+
+    .contacts {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        gap: 24px;
+        padding: 32px 24px;
+    }
+    .contacts-addr, .contacts-phone { justify-self: center; }
+    .contacts-addr p { font-size: 28px; }
+    .contacts-map iframe { height: 220px; }
+    .contacts-social { justify-content: center; }
+}
+
+/* ---------- Телефоны (до 600px) ---------- */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 14px 16px;
+    }
+
+    .logodiv {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    .logodiv > div:empty { display: none; }
+    .logodiv p { font-size: 18px; }
+    .logo { width: 80px; }
+
+    .glavnav {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    .glavnav p { font-size: 24px; }
+    .glavnav a { width: 100%; }
+    .glavnav button { width: 100%; border-radius: 20px; }
+
+    #glavkran { padding: 24px 16px; }
+    #glavkran h1 { font-size: 38px; margin-bottom: 12px; }
+    #glavkran p { font-size: 18px; }
+    #glavkran button {
+        width: 100%;
+        padding: 16px 20px;
+        font-size: 18px;
+    }
+    #glavkran button:hover { padding: 16px 20px; }
+
+    #text1 { padding: 28px 16px; }
+    .text { font-size: 17px; }
+
+    .galereya-text { font-size: 30px; margin: 28px 0 14px; }
+    #galereyaDiv {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 0 8px 20px;
+}
+
+    .preimushestva { padding: 28px 16px; }
+    .preimushestvaH2 { font-size: 28px; }
+    .preimushestvaDiv { grid-template-columns: 1fr; }
+
+.prices { padding: 28px 16px; }
+.prices h2 { font-size: 24px; }
+.prices-row { flex-direction: column; gap: 14px; max-width: 360px; }
+.price-col { flex: none; width: 100%; gap: 22px; }
+.price-col > button { padding: 14px 12px; font-size: 16px; }
+
+.prices article { padding: 30px 18px 18px; }
+.prices article::before { width: 80px; height: 20px; top: -10px; }
+.prices h3 { font-size: 18px; }
+.prices article > p { font-size: 20px; }
+.prices article > p span { font-size: 13px; }
+.prices ul { font-size: 15px; line-height: 1.5; }
+.prices article button { padding: 12px; font-size: 16px; }
+
+    main > section:has(> h2 + article) { padding: 16px 16px 40px; gap: 22px; }
+    main > section:has(> h2 + article) h2 { font-size: 28px; }
+    main > section:has(> h2 + article) article { width: 100%; max-width: 360px; }
+    main > section:has(> h2 + article) article p:first-child { font-size: 22px; }
+    main > section:has(> h2 + article) article p:nth-child(2) { font-size: 17px; }
+
+    .contacts { padding: 28px 16px; }
+    .contacts p { font-size: 18px; }
+    .contacts-addr p { font-size: 22px; }
+    .contacts-social a { width: 44px; height: 44px; }
+
+    /* модальные окна */
+    .modal { width: 96vw; }
+    .modal-body { padding: 32px 12px 20px; }
+    .modal h2 { font-size: 24px; }
+    .modal form, .modal .thanks { padding: 16px; }
+    .modal-dates { grid-template-columns: 1fr; gap: 0; }
+    .modal input[type="text"],
+    .modal input[type="tel"],
+    .modal input[type="date"] {
+        font-size: 16px; /* чтобы iOS не увеличивал страницу при фокусе */
+    }
+}
+
+/* ---------- Очень узкие экраны ---------- */
+@media (max-width: 360px) {
+    #glavkran h1 { font-size: 32px; }
+    .glavnav p { font-size: 20px; }
+}
+
+/* ---------- Уважение к настройке «меньше анимации» ---------- */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}
+
+@media (max-width: 360px) {
+    .prices h3 { font-size: 13px; }
+    .prices ul { font-size: 12px; }
+}
+
+/* ===== Компактное окно заявки ===== */
+.modal { width: min(760px, 94vw); }
+
+.modal-body { padding: 26px 24px 20px; max-height: 96vh; }
+.modal h2 { font-size: 28px; margin: 0 0 8px; }
+.modal-tariff { margin: 0 0 12px; }
+
+.modal form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 16px;
+    padding: 8px 24px 20px;
+}
+
+.modal form > div { margin-top: 10px; }
+.modal form .full,
+.modal-dates,
+.modal-sum,
+.modal .modal-check,
+.modal-submit { grid-column: 1 / -1; }
+
+.modal label { margin: 0 0 4px; }
+.modal-dates label:first-of-type { margin-top: 0; }
+.modal .modal-check { margin: 12px 0; }
+
+@media (max-width: 600px) {
+    .modal form { grid-template-columns: 1fr; padding: 8px 14px 16px; }
+}
+
+.contacts p { font-size: 28px; line-height: 1.4; }
+.contacts-addr p { font-size: 44px; }
+.contacts-map { width: 340px; padding: 0; }
+.contacts-map iframe { width: 100%; height: 200px; }
+.contacts-social a { width: 44px; height: 44px; }
+
+/* планшеты */
+@media (max-width: 1024px) {
+    .contacts p { font-size: 24px; }
+    .contacts-addr p { font-size: 32px; }
+    .contacts-map { width: 100%; max-width: 340px; }
+    .contacts-map iframe { height: 180px; }
+}
+
+/* телефоны */
+@media (max-width: 600px) {
+    .contacts p { font-size: 21px; }
+    .contacts-addr p { font-size: 24px; }
+    .contacts-map { max-width: 280px; }
+    .contacts-map iframe { height: 150px; }
+}
