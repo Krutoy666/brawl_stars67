@@ -142,4 +142,3 @@ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_M
 L.marker(coords).addTo(map)
     .bindPopup('Bark & Stay<br>Гостиница для собак')
     .openPopup();
-
